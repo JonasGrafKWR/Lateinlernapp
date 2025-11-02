@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "COSMOS_CONNECTION_STRING": "AccountEndpoint=https://your-cosmos-account.documents.azure.com:443/;AccountKey=your-cosmos-key;",
+    "COSMOS_DATABASE_NAME": "lateinlernapp",
+    "JWT_SECRET": "your-super-secret-jwt-key-change-in-production-min-32-chars",
+    "AZURE_OPENAI_ENDPOINT": "https://your-openai-resource.openai.azure.com/",
+    "AZURE_OPENAI_KEY": "your-openai-api-key",
+    "AZURE_OPENAI_DEPLOYMENT_NAME": "gpt-4o-mini"
+  }
+}

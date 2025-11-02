@@ -74,7 +74,7 @@ export async function login(request: HttpRequest, context: InvocationContext): P
     return responseUtils.success(authResponse, 'Login successful');
 
   } catch (error: any) {
-    context.log.error('Login error:', error);
+    context.log('Login error:', error);
     return responseUtils.error('Internal server error', 500);
   }
 }

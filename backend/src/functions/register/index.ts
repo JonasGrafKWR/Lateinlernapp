@@ -90,7 +90,7 @@ export async function register(request: HttpRequest, context: InvocationContext)
     return responseUtils.success(authResponse, 'User registered successfully');
 
   } catch (error: any) {
-    context.log.error('Registration error:', error);
+    context.log('Registration error:', error);
     return responseUtils.error('Internal server error', 500);
   }
 }
