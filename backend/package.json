@@ -1,0 +1,39 @@
+{
+  "name": "lateinlernapp-backend",
+  "version": "1.0.0",
+  "description": "Backend API für die Lateinlernapp mit Azure Functions",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "prestart": "npm run build",
+    "start": "func start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "latein",
+    "lernen",
+    "azure-functions",
+    "typescript",
+    "api"
+  ],
+  "author": "Jonas",
+  "license": "MIT",
+  "dependencies": {
+    "@azure/cosmos": "^4.1.1",
+    "@azure/functions": "^4.5.1",
+    "@types/uuid": "^10.0.0",
+    "axios": "^1.6.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "^20.9.0",
+    "azure-functions-core-tools": "^4.0.5530",
+    "typescript": "^5.2.2"
+  }
+}

@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Fluent UI overrides */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100vh;
+}
+
+/* Fluent UI custom CSS variables for consistent theming */
+:root {
+  --fluent-primary: #0078D4;
+  --fluent-primary-hover: #106EBE;
+  --fluent-neutral-light: #F3F2F1;
+  --fluent-neutral: #EDEBE9;
+}

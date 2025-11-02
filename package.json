@@ -1,20 +1,21 @@
 {
-  "name": "lateinlernapp",
+  "name": "lateinlernapp-workspace",
   "version": "1.0.0",
-  "description": "Eine App zum Lernen lateinischer Vokabeln und Grammatik",
-  "main": "index.js",
+  "description": "Full-Stack Lateinlernapp Workspace",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": ["latein", "lernen", "vokabeln", "grammatik", "bildung"],
-  "author": "Jonas",
-  "license": "MIT",
-  "dependencies": {
-    "express": "^4.18.2"
+    "dev": "concurrently \"npm run dev --prefix frontend\" \"npm run watch --prefix backend\"",
+    "build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "start:frontend": "npm run dev --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "install:all": "npm install --prefix frontend && npm install --prefix backend",
+    "clean": "rimraf frontend/dist frontend/node_modules backend/dist backend/node_modules node_modules"
   },
   "devDependencies": {
-    "nodemon": "^3.0.1"
-  }
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
 }
